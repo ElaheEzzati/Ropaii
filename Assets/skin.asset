@@ -1,0 +1,27 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 745a1a5afbae4d843bea485b55d3f2ae, type: 3}
+  m_Name: skin
+  m_EditorClassIdentifier: 
+  level: 1
+  level_2:
+    score: 20
+    sprite: {fileID: 21300000, guid: 56191bf27d141454892cef00b196f271, type: 3}
+    Backgrand: {fileID: 21300000, guid: 6a159c963ffdb604187ae9db32dcb1fb, type: 3}
+  level_3:
+    score: 40
+    sprite: {fileID: 21300000, guid: a4730d67397e15147884e6cde36f577d, type: 3}
+    Backgrand: {fileID: 21300000, guid: f0f6fdf9bc876eb4ea15feb6351ddb72, type: 3}
+  level_4:
+    score: 60
+    sprite: {fileID: 21300000, guid: 55ba027e6187f3b4d99e61280d8a09c6, type: 3}
+    Backgrand: {fileID: 21300000, guid: db3ff0962fcea7a4698900d188eced12, type: 3}
